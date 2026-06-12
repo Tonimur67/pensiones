@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esquema de Jubilación - TRLGSS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .grid-cajones {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .cajon {
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            background: #fafafa;
+            transition: transform 0.2s;
+        }
+        .cajon:hover {
+            transform: translateY(-5px);
+        }
+        .cajon-1 { border-top: 8px solid #e74c3c; }
+        .cajon-2 { border-top: 8px solid #2ecc71; }
+        .cajon-3 { border-top: 8px solid #f39c12; }
+        
+        .cajon h2 {
+            margin-top: 0;
+            font-size: 1.3rem;
+            color: #2c3e50;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 8px;
+            background: #e2e8f0;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .badge-1 { background: #fadbd8; color: #c0392b; }
+        .badge-2 { background: #d4efdf; color: #1e8449; }
+        .badge-3 { background: #fdebd0; color: #d35400; }
+
+        .art {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .puente-container {
+            background: #ebf5fb;
+            border: 2px dashed #3498db;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        .puente-title {
+            font-weight: bold;
+            color: #2980b9;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+        table, th, td {
+            border: 1px solid #cbd5e1;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        th { background-color: #f1f5f9; }
+
+        .nota-caso {
+            background-color: #fef9e7;
+            border-left: 5px solid #f1c40f;
+            padding: 15px;
+            margin-top: 25px;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Flujo de Fiscalización Legal: Pensión de Jubilación</h1>
+
+    <div class="grid-cajones">
+        <!-- CAJÓN 1 -->
+        <div class="cajon cajon-1">
+            <span class="badge badge-1">PASO 1: ACCESO</span>
+            <h2>CAJÓN 1: La Carencia</h2>
+            <span class="art">Artículo 205 TRLGSS</span>
+            <p><strong>¿Tiene la llave para entrar al sistema?</strong> Es un requisito eliminatorio.</p>
+            <ul>
+                <li><strong>Carencia General:</strong> 15 años cotizados a lo largo de toda la vida laboral.</li>
+                <li><strong>Carencia Específica:</strong> Mínimo 2 años comprendidos dentro de los últimos 15 años anteriores al hecho causante.</li>
+            </ul>
+        </div>
+
+        <!-- CAJÓN 2 -->
+        <div class="cajon cajon-2">
+            <span class="badge badge-2">PASO 2: CUANTÍA BASE</span>
+            <h2>CAJÓN 2: Porcentaje por Años</h2>
+            <span class="art">Artículo 210 TRLGSS</span>
+            <p><strong>¿Cuánto ha acumulado en el saco?</strong> Determina el porcentaje aplicable a la Base Reguladora.</p>
+            <ul>
+                <li><strong>Con 15 años:</strong> Se garantiza el 50% de la base.</li>
+                <li><strong>Para el 100%:</strong> Se requiere aplicar la escala transitoria (entre 36 y 37 años cotizados según el año).</li>
+                <li><em>Premia el esfuerzo contributivo total.</em></li>
+            </ul>
+        </div>
+
+        <!-- CAJÓN 3 -->
+        <div class="cajon cajon-3">
+            <span class="badge badge-3">PASO 3: AJUSTE POR EDAD</span>
+            <h2>CAJÓN 3: Coeficiente Reductor</h2>
+            <span class="art">Artículos 207 y 208 TRLGSS</span>
+            <p><strong>¿A qué hora llega a la cita?</strong> Solo se abre si el trabajador adelanta su retiro respecto a la edad ordinaria.</p>
+            <ul>
+                <li><strong>Anticipada Involuntaria:</strong> Hasta 4 años antes (Exige 33 años cotizados).</li>
+                <li><strong>Anticipada Voluntaria:</strong> Hasta 2 años antes (Exige 35 años cotizados).</li>
+                <li><strong>El castigo:</strong> Penalización mensual irreversible según tramos de cotización.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- EL CONVENIO ESPECIAL COMO CONECTOR -->
+    <div class="puente-container">
+        <div class="puente-title">🔗 El Puente: Convenio Especial (Orden TAS/2865/2003)</div>
+        <p>Acto voluntario con la TGSS que exige <strong>1.080 días cotizados en los últimos 12 años</strong>. Su impacto en los cajones es asimétrico:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Efecto en CAJÓN 1 (Carencia)</th>
+                    <th>Efecto en CAJÓN 2 (Porcentaje)</th>
+                    <th>Efecto en CAJÓN 3 (Coeficiente)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>SÍ AFECTA:</strong> Al mantener la situación asimilada al alta, computa para rellenar los 2 años exigidos dentro de los últimos 15.</td>
+                    <td><strong>SÍ AFECTA:</strong> Evita las "lagunas de cotización a cero", manteniendo elevada la Base Reguladora por la que se paga.</td>
+                    <td><strong>NO AFECTA:</strong> No elimina la penalización por edad. Si el trabajador se anticipa, sufrirá el coeficiente igualmente.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- NOTA PRÁCTICA PARA SUPUESTOS -->
+    <div class="nota-caso">
+        <strong>💡 Recuerda para el Supuesto Práctico (Caso del "Avisado" / Planes de Empresa):</strong>
+        <p>Si una empresa (ej. Correos) incentiva una salida, la Seguridad Social <strong>siempre aplicará el recorte del Cajón 3</strong> si hay anticipación de edad. La empresa puede compensar al empleado con una indemnización privada para "pagar" ese recorte, pero si el empleado utiliza ese dinero como puente y trabaja en otra empresa hasta alcanzar la edad ordinaria, evitará por completo que el INSS abra el Cajón 3, conservando la indemnización y el 100% de su pensión pública.</p>
+    </div>
+</div>
+
+</body>
+</html>
